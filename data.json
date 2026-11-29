@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-11-29T17:01:13.438Z",
+  "updated": "2026-11-29T17:21:13.335Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -83,23 +83,20 @@
       "open": "Mon, Wed, Thu",
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
-        "app_bio": "2026-11-30",
-        "bio": "2026-11-30",
-        "reentry": "2026-11-30"
+        "app_bio": "2027-01-06",
+        "bio": "2027-01-06",
+        "reentry": "2027-01-06"
       },
       "upcoming": {
         "app_bio": [
-          "2026-11-30",
           "2027-01-06",
           "2027-01-07"
         ],
         "bio": [
-          "2026-11-30",
           "2027-01-06",
           "2027-01-07"
         ],
         "reentry": [
-          "2026-11-30",
           "2027-01-06",
           "2027-01-07"
         ]
