@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-11-30T19:01:13.621Z",
+  "updated": "2026-11-30T19:21:14.042Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -25,13 +25,12 @@
       "open": "Mon, Wed, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/jacobsens/index.html?lang=en",
       "earliest": {
-        "app_bio": "2027-01-07",
+        "app_bio": "2027-01-08",
         "bio": "2026-12-01",
-        "reentry": "2027-01-07"
+        "reentry": "2027-01-08"
       },
       "upcoming": {
         "app_bio": [
-          "2027-01-07",
           "2027-01-08",
           "2027-01-11"
         ],
@@ -43,7 +42,6 @@
           "2026-12-21"
         ],
         "reentry": [
-          "2027-01-07",
           "2027-01-08",
           "2027-01-11"
         ]
@@ -63,7 +61,6 @@
       "upcoming": {
         "app_bio": [
           "2027-01-07",
-          "2027-01-08",
           "2027-01-11"
         ],
         "bio": [
@@ -73,7 +70,6 @@
         ],
         "reentry": [
           "2027-01-07",
-          "2027-01-08",
           "2027-01-11"
         ]
       }
@@ -115,7 +111,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aalborg/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-07",
-        "bio": "2026-12-01",
+        "bio": "2027-01-07",
         "reentry": "2027-01-07"
       },
       "upcoming": {
@@ -125,7 +121,6 @@
           "2027-01-11"
         ],
         "bio": [
-          "2026-12-01",
           "2027-01-07",
           "2027-01-08",
           "2027-01-11"
