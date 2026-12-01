@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-01T19:01:13.838Z",
+  "updated": "2026-12-01T19:21:13.984Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -55,7 +55,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2027-01-04",
+        "bio": "2027-01-11",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -63,7 +63,6 @@
           "2027-01-11"
         ],
         "bio": [
-          "2027-01-04",
           "2027-01-11"
         ],
         "reentry": [
@@ -166,7 +165,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aabenraa/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-04",
-        "bio": "2026-12-02",
+        "bio": "2027-01-04",
         "reentry": "2027-01-04"
       },
       "upcoming": {
@@ -178,11 +177,11 @@
           "2027-01-18"
         ],
         "bio": [
-          "2026-12-02",
           "2027-01-04",
           "2027-01-06",
           "2027-01-11",
-          "2027-01-13"
+          "2027-01-13",
+          "2027-01-18"
         ],
         "reentry": [
           "2027-01-04",
