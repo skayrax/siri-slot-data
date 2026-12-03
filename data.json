@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-03T14:21:13.917Z",
+  "updated": "2026-12-03T14:41:13.678Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -54,25 +54,22 @@
       "open": "Mon, Wed, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
-        "app_bio": "2026-12-03",
-        "bio": "2026-12-03",
-        "reentry": "2026-12-03"
+        "app_bio": "2027-01-11",
+        "bio": "2027-01-11",
+        "reentry": "2027-01-11"
       },
       "upcoming": {
         "app_bio": [
-          "2026-12-03",
           "2027-01-11",
           "2027-01-13",
           "2027-01-14"
         ],
         "bio": [
-          "2026-12-03",
           "2027-01-11",
           "2027-01-13",
           "2027-01-14"
         ],
         "reentry": [
-          "2026-12-03",
           "2027-01-11",
           "2027-01-13",
           "2027-01-14"
@@ -87,7 +84,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-07",
-        "bio": "2026-12-03",
+        "bio": "2027-01-07",
         "reentry": "2027-01-07"
       },
       "upcoming": {
@@ -98,7 +95,6 @@
           "2027-01-14"
         ],
         "bio": [
-          "2026-12-03",
           "2027-01-07",
           "2027-01-11",
           "2027-01-13",
@@ -147,7 +143,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/esbjerg/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-08",
-        "bio": "2026-12-04",
+        "bio": "2027-01-07",
         "reentry": "2027-01-08"
       },
       "upcoming": {
@@ -157,7 +153,6 @@
           "2027-01-14"
         ],
         "bio": [
-          "2026-12-04",
           "2027-01-07",
           "2027-01-08",
           "2027-01-11",
