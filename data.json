@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-03T17:41:13.662Z",
+  "updated": "2026-12-03T18:01:13.672Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -112,24 +112,20 @@
       "open": "Mon, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/aalborg/index.html?lang=en",
       "earliest": {
-        "app_bio": "2026-12-17",
-        "bio": "2026-12-17",
-        "reentry": "2026-12-17"
+        "app_bio": "2027-01-11",
+        "bio": "2027-01-11",
+        "reentry": "2027-01-11"
       },
       "upcoming": {
         "app_bio": [
-          "2026-12-17",
           "2027-01-11",
           "2027-01-14"
         ],
         "bio": [
-          "2026-12-17",
-          "2027-01-07",
           "2027-01-11",
           "2027-01-14"
         ],
         "reentry": [
-          "2026-12-17",
           "2027-01-11",
           "2027-01-14"
         ]
