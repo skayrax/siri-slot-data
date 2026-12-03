@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-03T15:01:13.986Z",
+  "updated": "2026-12-03T15:21:13.695Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -141,7 +141,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/esbjerg/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-08",
-        "bio": "2027-01-07",
+        "bio": "2026-12-03",
         "reentry": "2027-01-08"
       },
       "upcoming": {
@@ -151,6 +151,7 @@
           "2027-01-14"
         ],
         "bio": [
+          "2026-12-03",
           "2027-01-07",
           "2027-01-08",
           "2027-01-11",
