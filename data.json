@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-05T05:41:13.642Z",
+  "updated": "2026-12-05T06:01:13.621Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -208,14 +208,20 @@
       "open": "Selected Tuesdays",
       "booking": "https://scandic.cleverq.de/public/appointments/r%C3%B8nne/index.html?lang=en",
       "earliest": {
-        "app_bio": null,
-        "bio": null,
-        "reentry": null
+        "app_bio": "2027-01-05",
+        "bio": "2027-01-05",
+        "reentry": "2027-01-05"
       },
       "upcoming": {
-        "app_bio": [],
-        "bio": [],
-        "reentry": []
+        "app_bio": [
+          "2027-01-05"
+        ],
+        "bio": [
+          "2027-01-05"
+        ],
+        "reentry": [
+          "2027-01-05"
+        ]
       }
     }
   ]
