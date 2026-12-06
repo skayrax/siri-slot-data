@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-06T17:21:13.469Z",
+  "updated": "2026-12-06T17:41:13.372Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -182,7 +182,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aabenraa/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2026-12-07",
+        "bio": "2027-01-11",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -191,7 +191,6 @@
           "2027-01-13"
         ],
         "bio": [
-          "2026-12-07",
           "2027-01-11",
           "2027-01-13"
         ],
