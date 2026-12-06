@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-06T13:21:13.442Z",
+  "updated": "2026-12-06T13:41:13.558Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -25,29 +25,31 @@
       "open": "Mon, Wed, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/jacobsens/index.html?lang=en",
       "earliest": {
-        "app_bio": "2027-01-11",
-        "bio": "2026-12-14",
-        "reentry": "2027-01-11"
+        "app_bio": "2026-12-07",
+        "bio": "2026-12-07",
+        "reentry": "2026-12-07"
       },
       "upcoming": {
         "app_bio": [
+          "2026-12-07",
+          "2027-01-07",
           "2027-01-11",
           "2027-01-13",
-          "2027-01-14",
-          "2027-01-15"
+          "2027-01-14"
         ],
         "bio": [
+          "2026-12-07",
           "2026-12-14",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-22",
-          "2027-01-08"
+          "2026-12-22"
         ],
         "reentry": [
+          "2026-12-07",
+          "2027-01-07",
           "2027-01-11",
           "2027-01-13",
-          "2027-01-14",
-          "2027-01-15"
+          "2027-01-14"
         ]
       }
     },
@@ -59,7 +61,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-14",
-        "bio": "2026-12-07",
+        "bio": "2027-01-13",
         "reentry": "2027-01-14"
       },
       "upcoming": {
@@ -68,8 +70,6 @@
           "2027-01-15"
         ],
         "bio": [
-          "2026-12-07",
-          "2027-01-06",
           "2027-01-13",
           "2027-01-14",
           "2027-01-15"
@@ -88,7 +88,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2027-01-07",
+        "bio": "2027-01-06",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -98,6 +98,7 @@
           "2027-01-14"
         ],
         "bio": [
+          "2027-01-06",
           "2027-01-07",
           "2027-01-11",
           "2027-01-13",
