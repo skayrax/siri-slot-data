@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-07T04:01:13.506Z",
+  "updated": "2026-12-07T04:21:13.606Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -92,7 +92,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2026-12-14",
+        "bio": "2027-01-07",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -103,11 +103,11 @@
           "2027-01-18"
         ],
         "bio": [
-          "2026-12-14",
-          "2027-01-06",
           "2027-01-07",
           "2027-01-11",
-          "2027-01-13"
+          "2027-01-13",
+          "2027-01-14",
+          "2027-01-18"
         ],
         "reentry": [
           "2027-01-11",
@@ -157,7 +157,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/esbjerg/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2027-01-07",
+        "bio": "2027-01-11",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -168,7 +168,6 @@
           "2027-01-18"
         ],
         "bio": [
-          "2027-01-07",
           "2027-01-11",
           "2027-01-14",
           "2027-01-15",
@@ -190,7 +189,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aabenraa/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2026-12-07",
+        "bio": "2027-01-11",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -202,11 +201,11 @@
           "2027-01-25"
         ],
         "bio": [
-          "2026-12-07",
           "2027-01-11",
           "2027-01-13",
           "2027-01-18",
-          "2027-01-20"
+          "2027-01-20",
+          "2027-01-25"
         ],
         "reentry": [
           "2027-01-11",
@@ -224,20 +223,14 @@
       "open": "Selected Tuesdays",
       "booking": "https://scandic.cleverq.de/public/appointments/r%C3%B8nne/index.html?lang=en",
       "earliest": {
-        "app_bio": "2027-01-05",
-        "bio": "2027-01-05",
-        "reentry": "2027-01-05"
+        "app_bio": null,
+        "bio": null,
+        "reentry": null
       },
       "upcoming": {
-        "app_bio": [
-          "2027-01-05"
-        ],
-        "bio": [
-          "2027-01-05"
-        ],
-        "reentry": [
-          "2027-01-05"
-        ]
+        "app_bio": [],
+        "bio": [],
+        "reentry": []
       }
     }
   ]
