@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-08T10:21:15.323Z",
+  "updated": "2026-12-08T10:41:14.451Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -26,7 +26,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/jacobsens/index.html?lang=en",
       "earliest": {
         "app_bio": "2026-12-18",
-        "bio": "2026-12-11",
+        "bio": "2026-12-18",
         "reentry": "2026-12-18"
       },
       "upcoming": {
@@ -38,11 +38,11 @@
           "2027-01-11"
         ],
         "bio": [
-          "2026-12-11",
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2027-01-04"
+          "2027-01-04",
+          "2027-01-06"
         ],
         "reentry": [
           "2026-12-18",
@@ -60,23 +60,26 @@
       "open": "Mon, Wed, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
-        "app_bio": "2027-01-14",
-        "bio": "2027-01-11",
-        "reentry": "2027-01-14"
+        "app_bio": "2026-12-09",
+        "bio": "2026-12-09",
+        "reentry": "2026-12-09"
       },
       "upcoming": {
         "app_bio": [
+          "2026-12-09",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18"
         ],
         "bio": [
+          "2026-12-09",
           "2027-01-11",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18"
         ],
         "reentry": [
+          "2026-12-09",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18"
@@ -217,14 +220,20 @@
       "open": "Selected Tuesdays",
       "booking": "https://scandic.cleverq.de/public/appointments/r%C3%B8nne/index.html?lang=en",
       "earliest": {
-        "app_bio": null,
-        "bio": null,
-        "reentry": null
+        "app_bio": "2027-01-05",
+        "bio": "2027-01-05",
+        "reentry": "2027-01-05"
       },
       "upcoming": {
-        "app_bio": [],
-        "bio": [],
-        "reentry": []
+        "app_bio": [
+          "2027-01-05"
+        ],
+        "bio": [
+          "2027-01-05"
+        ],
+        "reentry": [
+          "2027-01-05"
+        ]
       }
     }
   ]
