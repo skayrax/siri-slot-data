@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-09T18:41:16.575Z",
+  "updated": "2026-12-09T19:01:14.967Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -61,7 +61,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-18",
-        "bio": "2027-01-18",
+        "bio": "2027-01-11",
         "reentry": "2027-01-18"
       },
       "upcoming": {
@@ -70,6 +70,7 @@
           "2027-01-20"
         ],
         "bio": [
+          "2027-01-11",
           "2027-01-18",
           "2027-01-20"
         ],
@@ -87,7 +88,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2026-12-22",
+        "bio": "2027-01-11",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -99,11 +100,11 @@
           "2027-01-20"
         ],
         "bio": [
-          "2026-12-22",
           "2027-01-11",
           "2027-01-13",
           "2027-01-14",
-          "2027-01-18"
+          "2027-01-18",
+          "2027-01-20"
         ],
         "reentry": [
           "2027-01-11",
@@ -134,10 +135,10 @@
         ],
         "bio": [
           "2026-12-10",
-          "2026-12-11",
           "2027-01-04",
           "2027-01-14",
-          "2027-01-15"
+          "2027-01-15",
+          "2027-01-18"
         ],
         "reentry": [
           "2026-12-10",
@@ -183,13 +184,12 @@
       "open": "Mon, Wed",
       "booking": "https://scandic.cleverq.de/public/appointments/aabenraa/index.html?lang=en",
       "earliest": {
-        "app_bio": "2027-01-13",
+        "app_bio": "2027-01-18",
         "bio": "2027-01-13",
-        "reentry": "2027-01-13"
+        "reentry": "2027-01-18"
       },
       "upcoming": {
         "app_bio": [
-          "2027-01-13",
           "2027-01-18",
           "2027-01-20",
           "2027-01-25",
@@ -203,7 +203,6 @@
           "2027-01-27"
         ],
         "reentry": [
-          "2027-01-13",
           "2027-01-18",
           "2027-01-20",
           "2027-01-25",
