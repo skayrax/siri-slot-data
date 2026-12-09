@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-09T22:21:14.478Z",
+  "updated": "2026-12-09T22:41:20.814Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -88,7 +88,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-11",
-        "bio": "2027-01-11",
+        "bio": "2026-12-14",
         "reentry": "2027-01-11"
       },
       "upcoming": {
@@ -100,11 +100,11 @@
           "2027-01-20"
         ],
         "bio": [
+          "2026-12-14",
           "2027-01-11",
           "2027-01-13",
           "2027-01-14",
-          "2027-01-18",
-          "2027-01-20"
+          "2027-01-18"
         ],
         "reentry": [
           "2027-01-11",
@@ -122,25 +122,22 @@
       "open": "Mon, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/aalborg/index.html?lang=en",
       "earliest": {
-        "app_bio": "2026-12-10",
-        "bio": "2026-12-10",
-        "reentry": "2026-12-10"
+        "app_bio": "2027-01-14",
+        "bio": "2027-01-14",
+        "reentry": "2027-01-14"
       },
       "upcoming": {
         "app_bio": [
-          "2026-12-10",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18"
         ],
         "bio": [
-          "2026-12-10",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18"
         ],
         "reentry": [
-          "2026-12-10",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18"
