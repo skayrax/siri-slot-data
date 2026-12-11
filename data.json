@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-11T20:41:15.882Z",
+  "updated": "2026-12-11T21:01:16.693Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -26,7 +26,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/jacobsens/index.html?lang=en",
       "earliest": {
         "app_bio": "2026-12-19",
-        "bio": "2026-12-19",
+        "bio": "2026-12-17",
         "reentry": "2026-12-19"
       },
       "upcoming": {
@@ -38,11 +38,11 @@
           "2027-01-14"
         ],
         "bio": [
+          "2026-12-17",
+          "2026-12-18",
           "2026-12-19",
           "2026-12-22",
-          "2027-01-06",
-          "2027-01-07",
-          "2027-01-08"
+          "2027-01-06"
         ],
         "reentry": [
           "2026-12-19",
