@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-16T09:41:13.877Z",
+  "updated": "2026-12-16T10:01:17.159Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -25,13 +25,13 @@
       "open": "Mon, Wed, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/jacobsens/index.html?lang=en",
       "earliest": {
-        "app_bio": "2026-12-17",
+        "app_bio": "2026-12-16",
         "bio": "2026-12-16",
-        "reentry": "2026-12-17"
+        "reentry": "2026-12-16"
       },
       "upcoming": {
         "app_bio": [
-          "2026-12-17",
+          "2026-12-16",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18",
@@ -45,7 +45,7 @@
           "2026-12-22"
         ],
         "reentry": [
-          "2026-12-17",
+          "2026-12-16",
           "2027-01-14",
           "2027-01-15",
           "2027-01-18",
@@ -61,7 +61,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-21",
-        "bio": "2027-01-21",
+        "bio": "2026-12-16",
         "reentry": "2027-01-21"
       },
       "upcoming": {
@@ -72,6 +72,7 @@
           "2027-01-27"
         ],
         "bio": [
+          "2026-12-16",
           "2027-01-21",
           "2027-01-22",
           "2027-01-25",
@@ -93,7 +94,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/odense/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-14",
-        "bio": "2027-01-13",
+        "bio": "2027-01-14",
         "reentry": "2027-01-14"
       },
       "upcoming": {
@@ -105,11 +106,11 @@
           "2027-01-25"
         ],
         "bio": [
-          "2027-01-13",
           "2027-01-14",
           "2027-01-18",
           "2027-01-20",
-          "2027-01-21"
+          "2027-01-21",
+          "2027-01-25"
         ],
         "reentry": [
           "2027-01-14",
@@ -128,7 +129,7 @@
       "booking": "https://scandic.cleverq.de/public/appointments/aalborg/index.html?lang=en",
       "earliest": {
         "app_bio": "2027-01-18",
-        "bio": "2026-12-17",
+        "bio": "2027-01-07",
         "reentry": "2027-01-18"
       },
       "upcoming": {
@@ -139,7 +140,7 @@
           "2027-01-25"
         ],
         "bio": [
-          "2026-12-17",
+          "2027-01-07",
           "2027-01-18",
           "2027-01-21",
           "2027-01-22",
