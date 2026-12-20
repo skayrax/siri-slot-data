@@ -1,6 +1,6 @@
 {
   "demo": false,
-  "updated": "2026-12-20T21:21:13.777Z",
+  "updated": "2026-12-20T21:41:13.578Z",
   "errors": 0,
   "total": 21,
   "services": [
@@ -60,24 +60,27 @@
       "open": "Mon, Wed, Thu, Fri",
       "booking": "https://scandic.cleverq.de/public/appointments/aarhus/index.html?lang=en",
       "earliest": {
-        "app_bio": "2027-01-25",
-        "bio": "2027-01-25",
-        "reentry": "2027-01-25"
+        "app_bio": "2026-12-21",
+        "bio": "2026-12-21",
+        "reentry": "2026-12-21"
       },
       "upcoming": {
         "app_bio": [
+          "2026-12-21",
           "2027-01-25",
           "2027-01-27",
           "2027-01-28",
           "2027-01-29"
         ],
         "bio": [
+          "2026-12-21",
           "2027-01-25",
           "2027-01-27",
           "2027-01-28",
           "2027-01-29"
         ],
         "reentry": [
+          "2026-12-21",
           "2027-01-25",
           "2027-01-27",
           "2027-01-28",
